@@ -11,7 +11,7 @@
   "website": "https://Github.com/bylickilabs",  
   "license": "MIT",
   "dependencies": {
-    "express": "^4.17.1",
+    "express": "^4.22.1",
     "body-parser": "^1.19.0",
     "crypto-js": "^4.2.0"
   }
